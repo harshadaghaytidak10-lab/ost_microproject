@@ -1,0 +1,342 @@
+/* GENERAL PAGE */
+
+body{
+margin:0;
+font-family:Arial;
+background:#f1f3f6;
+}
+
+h1{
+text-align:center;
+margin-top:30px;
+color:#333;
+}
+
+
+/* HEADER */
+
+header{
+background:#2874f0;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:10px 40px;
+color:white;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+
+/* NAVIGATION */
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+
+/* SEARCH BAR */
+
+.search-box input{
+width:400px;
+padding:8px;
+border:none;
+border-radius:3px;
+}
+
+
+/* CATEGORY SECTION */
+
+.category-section{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+background:white;
+}
+
+.category{
+text-align:center;
+}
+
+.category img{
+width:80px;
+height:80px;
+border-radius:50%;
+border:3px solid #2874f0;
+padding:5px;
+transition:0.3s;
+}
+
+.category img:hover{
+transform:scale(1.1);
+}
+
+.category p{
+font-weight:bold;
+margin-top:5px;
+}
+
+
+/* BANNER */
+
+.banner img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+
+/* SECTION TITLE */
+
+.section-title{
+margin-left:40px;
+margin-top:30px;
+}
+
+
+/* PRODUCT GRID */
+
+.container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:40px;
+justify-items:center;
+}
+
+
+/* PRODUCT CARD */
+
+.product{
+width:250px;
+background:rgb(248, 247, 247);
+border-radius:12px;
+padding:20px;
+text-align:center;
+border:1px solid #ddd;
+transition:0.3s;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+/* PRODUCT IMAGE */
+
+.product img{
+width:180px;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+transition:0.3s;
+}
+
+.product:hover img{
+transform:scale(1.1);
+}
+
+
+/* PRODUCT NAME */
+
+.product h3{
+font-size:18px;
+margin:10px 0;
+color:#333;
+}
+
+
+/* PRICE */
+
+.price{
+font-size:18px;
+color:#2e7d32;
+font-weight:bold;
+}
+
+
+/* RATING */
+
+.rating{
+font-size:18px;
+color:#ff9800;
+margin:5px 0;
+}
+
+
+/* ADD TO CART BUTTON */
+
+.cart-btn{
+background:#2874f0;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+margin-top:10px;
+}
+
+.cart-btn:hover{
+background:#ff9f00;
+}
+
+
+/* GO HOME BUTTON */
+
+.btn{
+background:#2874f0;
+color:white;
+padding:12px 25px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+display:inline-block;
+margin:30px;
+}
+
+.btn:hover{
+background:#ff9f00;
+}
+
+
+/* FORMS (LOGIN + FEEDBACK) */
+
+form{
+width:400px;
+margin:auto;
+margin-top:50px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+form h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+textarea{
+height:100px;
+}
+
+form button{
+width:100%;
+background:#2874f0;
+color:white;
+padding:10px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+form button:hover{
+background:#ff9f00;
+}
+
+/* ABOUT PAGE */
+
+.about-box{
+width:70%;
+margin:auto;
+background:rgb(17, 3, 3);
+padding:30px;
+margin-top:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+line-height:1.6;
+font-size:17px;
+}
+
+.about-box p{
+margin-bottom:15px;
+}
+
+
+/* EMPTY CART PAGE */
+
+.empty-cart{
+text-align:center;
+margin-top:120px;
+}
+
+.empty-cart h1{
+font-size:28px;
+margin-bottom:20px;
+}
+.orders-box{
+width:400px;
+margin:80px auto;
+background:white;
+padding:30px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.orders-box h2{
+margin-bottom:10px;
+color:#333;
+}
+
+.orders-box p{
+margin-bottom:20px;
+color:#555;
+}
+
+/* FOOTER */
+
+footer{
+background:#172337;
+color:white;
+margin-top:40px;
+padding:30px 0;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+.footer-box{
+width:200px;
+}
+
+.footer-box h3{
+margin-bottom:10px;
+}
+
+.footer-box p{
+font-size:14px;
+margin:5px 0;
+}
+
+.copyright{
+text-align:center;
+margin-top:20px;
+font-size:14px;
+}
